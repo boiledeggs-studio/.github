@@ -1,13 +1,14 @@
-<a href="https://boiledeggs.studio"><img src="studio.jpg" alt="Boiled Eggs Studio: indie apps and games from Croatia" width="100%"></a>
+<a href="https://boiledeggs.studio"><img src="hero.svg" alt="Boiled Eggs Studio. Useful apps. Playful games." width="100%"></a>
 
-# Useful apps. Playful games.
+<h3 align="center">A small independent studio from Croatia.<br>Tools for everyday life, games for a little escape.</h3>
 
-Boiled Eggs is a small independent studio in Croatia, run by Jakša Tomović. We make tools for everyday life and games for a little escape.
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=studio.boiledeggs.cleave"><img src="cleave.svg" alt="Cleave: a precision cutting puzzle, out now on Google Play" width="32%"></a>
+  <a href="https://tonko.app/"><img src="tonko.svg" alt="Tonko: a pocket-money app for children and parents" width="32%"></a>
+  <a href="https://www.boiledeggs.studio/verbiq/"><img src="verbiq.svg" alt="Verbiq: read your own books one word at a time, coming soon" width="32%"></a>
+</p>
 
-| | | |
-| --- | --- | --- |
-| **[Cleave](https://www.boiledeggs.studio/games/cleave/)** | Split the shape. Find the balance. A precision cutting puzzle for Android. | [Get it on Google Play](https://play.google.com/store/apps/details?id=studio.boiledeggs.cleave) |
-| **[Tonko](https://www.boiledeggs.studio/apps/tonko/)** | Small money habits. A big tomorrow. A pocket-money app for children and parents. | [tonko.app](https://tonko.app/) |
-| **[Verbiq](https://www.boiledeggs.studio/verbiq/)** | Less noise. More story. Read your own books one word at a time, on the phone or on a small Bluetooth display. | Coming soon |
-
-**Website:** [boiledeggs.studio](https://boiledeggs.studio) · **Say hello:** [hello@boiledeggs.studio](mailto:hello@boiledeggs.studio)
+<p align="center">
+  <a href="https://boiledeggs.studio"><b>boiledeggs.studio</b></a> &nbsp;·&nbsp;
+  <a href="mailto:hello@boiledeggs.studio">Say hello</a>
+</p>
