@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=studio.boiledeggs.cleave"><img src="cleave.svg" alt="Cleave: a precision cutting puzzle, out now on Google Play" width="32%"></a>
   <a href="https://tonko.app/"><img src="tonko.svg" alt="Tonko: a pocket-money app for children and parents" width="32%"></a>
-  <a href="https://www.boiledeggs.studio/verbiq/"><img src="verbiq.svg" alt="Verbiq: read your own books one word at a time, coming soon" width="32%"></a>
+  <a href="https://www.boiledeggs.studio/lectira/"><img src="lectira.svg" alt="Lectira: read your own books one word at a time, coming soon" width="32%"></a>
 </p>
 
 <p align="center">
